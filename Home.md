@@ -1,4 +1,4 @@
-
+![](https://github.com/santiagoSaMi/Lab-2Redes/blob/main/images/logo_sabana.png)
 ## Lab#3 - Subneteo, Configuración y simulación de LAN
 ### Integrantes:
 * Santiago Sabogal Millan (0000288117)
