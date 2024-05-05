@@ -41,6 +41,7 @@ Los siguientes conceptos son claves para la realización de este laboratorio. Co
 ## 4. Resultados y Análisis
 A continuación, se presentan los resultados obtenidos y los análisis realizados durante el laboratorio:
 ![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/topologia-logica.jpeg)
+
 Figura 1: Parte lógica
 
 **Desarrollo del Esquema de Direccionamiento IPv4**
@@ -49,9 +50,11 @@ El esquema de direccionamiento IPv4 se desarrolló siguiendo las pautas proporci
 La validación de este esquema se llevó a cabo mediante la configuración de las direcciones IP en los dispositivos correspondientes y la verificación de la conectividad entre ellos. Se utilizó la herramienta de ping en Packet Tracer para asegurarse de que los dispositivos pudieran comunicarse correctamente dentro de sus respectivas VLANs y entre VLANs.
 
 ![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/dcph.jpeg)
+
 Figura 2: DHCP
 
 ![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/ipconfiguracion.jpeg)
+
 Figura 3: Configuración dada por DHCP
 
 **Evaluación del Flujo de Datos**
@@ -62,9 +65,11 @@ Para validar el acceso a la página web personalizada alojada en el servidor Web
 También se probó la conectividad entre dispositivos de diferentes VLANs y entre PCs y el Gateway utilizando la herramienta de ping en Packet Tracer. Se verificó que los dispositivos pudieran comunicarse entre sí dentro de la misma VLAN y que los PCs pudieran alcanzar el Gateway para acceder a redes externas.
 
 ![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/vlans.jpeg)
+
 Figura 4: VLANs
 
 ![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/wlans.jpeg)
+
 Figura 5: WLANs para dispositivos inalámbricos
 
 **Acceso a la Página Web Alojada en el Servidor Web**
@@ -74,6 +79,7 @@ Se verificó que todos los dispositivos finales de las diferentes VLANs pudieran
 Se realizaron pruebas de conectividad entre dispositivos de diferentes VLANs para asegurarse de que las políticas de enrutamiento y las configuraciones VLAN estuvieran correctamente implementadas. Se utilizó la herramienta de ping en Packet Tracer para enviar paquetes ICMP entre dispositivos de diferentes VLANs. Se observó que los paquetes pudieran alcanzar su destino sin problemas, lo que indicaba que la comunicación entre VLANs estaba permitida y que los routers estaban correctamente configurados para el enrutamiento entre VLANs.
 
 ![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/router.jpeg)
+
 Figura 6: Encapsulamiento
 
 **Conectividad de los PCs al Gateway**
