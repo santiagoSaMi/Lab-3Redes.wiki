@@ -42,7 +42,7 @@ Los siguientes conceptos son claves para la realización de este laboratorio. Co
 A continuación, se presentan los resultados obtenidos y los análisis realizados durante el laboratorio:
 ![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/topologia-logica.jpeg)
 
-Figura 1: Parte lógica
+_Figura 1: Parte lógica_
 
 **Desarrollo del Esquema de Direccionamiento IPv4**
 El esquema de direccionamiento IPv4 se desarrolló siguiendo las pautas proporcionadas en el enunciado del laboratorio. Se asignaron rangos de direcciones IP para cada VLAN en la red "Campus", así como para los enlaces WAN y la LAN de servidores. La tabla de direccionamiento se completó teniendo en cuenta la estructura especificada, asignando direcciones IP a cada dispositivo de la topología.
@@ -51,11 +51,11 @@ La validación de este esquema se llevó a cabo mediante la configuración de la
 
 ![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/dcph.jpeg)
 
-Figura 2: DHCP
+_Figura 2: DHCP_
 
 ![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/ipconfiguracion.jpeg)
 
-Figura 3: Configuración dada por DHCP
+_Figura 3: Configuración dada por DHCP_
 
 **Evaluación del Flujo de Datos**
 Se evaluó el flujo bidireccional de datos para acceder a la página web alojada en el servidor Web desde los nodos terminales de las diferentes VLANs. Se verificó la conectividad entre PCs y dispositivos móviles de diferentes VLANs, así como la conectividad de los PCs al Gateway.
@@ -66,11 +66,11 @@ También se probó la conectividad entre dispositivos de diferentes VLANs y entr
 
 ![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/vlans.jpeg)
 
-Figura 4: VLANs
+_Figura 4: VLANs_
 
 ![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/wlans.jpeg)
 
-Figura 5: WLANs para dispositivos inalámbricos
+_Figura 5: WLANs para dispositivos inalámbricos_
 
 **Acceso a la Página Web Alojada en el Servidor Web**
 Se verificó que todos los dispositivos finales de las diferentes VLANs pudieran acceder correctamente a la página web alojada en el servidor Web. Utilizando un navegador web en cada dispositivo, se introdujo el nombre de dominio en el formato especificado en el enunciado del laboratorio (por ejemplo, jmalk.net). Se observó que todos los dispositivos pudieran cargar la página web sin problemas, lo que indicaba que el servicio DNS estaba funcionando correctamente y que la comunicación entre dispositivos de diferentes VLANs estaba permitida.
@@ -80,7 +80,7 @@ Se realizaron pruebas de conectividad entre dispositivos de diferentes VLANs par
 
 ![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/router.jpeg)
 
-Figura 6: Encapsulamiento
+_Figura 6: Encapsulamiento_
 
 **Conectividad de los PCs al Gateway**
 Se verificó que los PCs pudieran alcanzar el Gateway para acceder a redes externas, como Internet. Se utilizó la herramienta de ping en Packet Tracer para enviar paquetes ICMP desde los PCs al Gateway. Se observó que los paquetes pudieran llegar al Gateway y que se recibieran respuestas, lo que indicaba que la conexión entre los PCs y el Gateway estaba establecida correctamente y que los routers estaban configurados adecuadamente para permitir el acceso a redes externas.
