@@ -53,7 +53,7 @@ La validación de este esquema se llevó a cabo mediante la configuración de la
 
 _Figura 2: DHCP_
 
-![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/tabla.jpeg)
+![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/tabla.png)
 
 _Figura 3: Configuración dada por DHCP_
 
