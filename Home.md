@@ -55,7 +55,7 @@ _Figura 2: DHCP_
 
 ![](https://github.com/santiagoSaMi/Lab-3Redes/blob/main/images/tabla.png)
 
-_Figura 3: Configuración dada por DHCP_
+_Figura 3: Tabla de la configuración de cada dispositivo dada por DHCP_
 
 **Evaluación del Flujo de Datos**
 Se evaluó el flujo bidireccional de datos para acceder a la página web alojada en el servidor Web desde los nodos terminales de las diferentes VLANs. Se verificó la conectividad entre PCs y dispositivos móviles de diferentes VLANs, así como la conectividad de los PCs al Gateway.
